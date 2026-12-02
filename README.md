@@ -7,8 +7,6 @@ A Flask web application that estimates the median house value of a California di
 
 Enter location, housing, and demographic details into the web form and get an instant price estimate.
 
-> ⚠️ **Disclaimer:** This project is for educational purposes only. Predictions are statistical estimates, not official property appraisals.
-
 ---
 
 ## ✨ Features
@@ -146,12 +144,4 @@ The dataset is based on the 1990 California census (the well-known *California H
 
 ---
 
-## 📄 License
 
-Add a license of your choice (e.g., [MIT](https://choosealicense.com/licenses/mit/)) before publishing.
-
----
-
-## 🙋 Author
-
-**Your Name** — [GitHub](https://github.com/<your-username>)
